@@ -1,0 +1,6 @@
+{
+  "name": "Chronos Planner Pro",
+  "description": "AIを活用したクイック入力とカレンダー連携を備えた、高度なデイリースケジュール管理ツール。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
